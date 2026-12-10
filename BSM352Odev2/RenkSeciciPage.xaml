@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352Odev2.RenkSeciciPage"
+             x:Name="SayfaKok"
+             Title="Renk Seçici">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15" VerticalOptions="Center">
+
+            <Border BackgroundColor="White" StrokeShape="RoundRectangle 15" Padding="20" Stroke="LightGray">
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Renk Seçici"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="#333333"
+                           HorizontalOptions="Center" />
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Label Text="Kırmızı Ton:" TextColor="Red" FontAttributes="Bold" />
+                        <Label x:Name="lblRed" Text="128" TextColor="Red" FontAttributes="Bold" />
+                    </HorizontalStackLayout>
+                    <Slider x:Name="sldRed" Minimum="0" Maximum="255" Value="128"
+                            MinimumTrackColor="Red" ThumbColor="Red"
+                            ValueChanged="SldRenk_ValueChanged" />
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Label Text="Yeşil Ton:" TextColor="Green" FontAttributes="Bold" />
+                        <Label x:Name="lblGreen" Text="128" TextColor="Green" FontAttributes="Bold" />
+                    </HorizontalStackLayout>
+                    <Slider x:Name="sldGreen" Minimum="0" Maximum="255" Value="128"
+                            MinimumTrackColor="Green" ThumbColor="Green"
+                            ValueChanged="SldRenk_ValueChanged" />
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Label Text="Mavi Ton:" TextColor="Blue" FontAttributes="Bold" />
+                        <Label x:Name="lblBlue" Text="128" TextColor="Blue" FontAttributes="Bold" />
+                    </HorizontalStackLayout>
+                    <Slider x:Name="sldBlue" Minimum="0" Maximum="255" Value="128"
+                            MinimumTrackColor="Blue" ThumbColor="Blue"
+                            ValueChanged="SldRenk_ValueChanged" />
+
+                    <Border StrokeShape="RoundRectangle 8" Stroke="LightGray" Padding="10">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label x:Name="lblHexKod"
+                                   Text="#808080"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#333333"
+                                   VerticalOptions="Center"
+                                   HorizontalOptions="Center" />
+                            <Button Text="Kopyala"
+                                    Grid.Column="1"
+                                    Clicked="BtnKopyala_Clicked"
+                                    BackgroundColor="#512BD4"
+                                    TextColor="White" />
+                        </Grid>
+                    </Border>
+
+                    <Button Text="Rastgele Renk"
+                            Clicked="BtnRastgele_Clicked"
+                            BackgroundColor="#512BD4"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="8"
+                            HeightRequest="45" />
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

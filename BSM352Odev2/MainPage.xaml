@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352Odev2.MainPage"
+             Title="Ana Sayfa">
+
+    <Grid>
+        <Image Source="arkaplan.jpg"
+               Aspect="AspectFill" />
+        <ScrollView>
+            <VerticalStackLayout Padding="30"
+                                 Spacing="20"
+                                 VerticalOptions="Center"
+                                 HorizontalOptions="Center">
+
+                <Border BackgroundColor="{AppThemeBinding Light=#E6FFFFFF, Dark=#E61E1E2E}"
+                        StrokeShape="RoundRectangle 20"
+                        StrokeThickness="1"
+                        Stroke="{AppThemeBinding Light=#CCCCCC, Dark=#444444}"
+                        Padding="35,30">
+                    <VerticalStackLayout Spacing="18" HorizontalOptions="Center">
+
+                        <!-- pp -->
+                        <Border StrokeShape="Ellipse"
+                                StrokeThickness="3"
+                                Stroke="#512BD4"
+                                Padding="0"
+                                HeightRequest="186"
+                                WidthRequest="186"
+                                HorizontalOptions="Center">
+                            <Image Source="profil.png"
+                                   Aspect="AspectFill"
+                                   HeightRequest="180"
+                                   WidthRequest="180"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center">
+                                <Image.Clip>
+                                    <EllipseGeometry Center="90,90"
+                                                     RadiusX="90"
+                                                     RadiusY="90" />
+                                </Image.Clip>
+                            </Image>
+                        </Border>
+
+                        <Label Text="Aslı Alper"
+                               TextColor="{AppThemeBinding Light=#212121, Dark=#FFFFFF}"
+                               FontSize="26"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+
+                        <Label Text="Bartın Üniversitesi&#10;Bilgisayar Mühendisliği"
+                               FontSize="16"
+                               TextColor="{AppThemeBinding Light=#555555, Dark=#CCCCCC}"
+                               HorizontalTextAlignment="Center"
+                               HorizontalOptions="Center" />
+
+                        <Border BackgroundColor="#512BD4"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="20,10"
+                                HorizontalOptions="Center">
+                            <Label Text="BSM352 - ÖDEV 2"
+                                   TextColor="White"
+                                   FontSize="18"
+                                   FontAttributes="Bold" />
+                        </Border>
+
+                        <!-- Koyu / Açık Mod  -->
+                        <Button x:Name="btnTema"
+                                Text="🌙 Koyu Moda Geç"
+                                Clicked="BtnTema_Clicked"
+                                BackgroundColor="{AppThemeBinding Light=#EDE7F6, Dark=#311B92}"
+                                TextColor="{AppThemeBinding Light=#512BD4, Dark=White}"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                Margin="0,5,0,0" />
+
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
